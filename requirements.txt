@@ -1,0 +1,5 @@
+streamlit>=1.38
+networkx>=3.2
+sympy>=1.12
+matplotlib>=3.8
+numpy>=1.26
